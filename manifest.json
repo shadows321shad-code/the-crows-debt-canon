@@ -1,0 +1,61 @@
+{
+  "source_commit": "745a759ac568aa39938aa2864fcff8217512afc3",
+  "published_utc": "2026-12-13 23:34 UTC",
+  "files": [
+    {
+      "path": ".claude/skills/cinematic-spatial-continuity/references/prompt-contract.md",
+      "bytes": 6033,
+      "sha256": "5ec21856b13b8d04b3f355b1ee34d6cbeb270a7f7befd7d9ddcd98c6b4c7aaf7"
+    },
+    {
+      "path": ".claude/skills/cinematic-spatial-continuity/references/scene-ledger.md",
+      "bytes": 5085,
+      "sha256": "4d5ee219e8b50a6cf8f6329ed7270e9493cb5a9f9bafab321df8b3f422cc7dd3"
+    },
+    {
+      "path": ".claude/skills/movie-director/references/element-names.md",
+      "bytes": 11671,
+      "sha256": "e7871d4c31eb01559f2fa24c2b757690a4aa4ba45ad1f3cbbdd971e174aa58b0"
+    },
+    {
+      "path": ".claude/skills/movie-director/references/scene-prompts.md",
+      "bytes": 26644,
+      "sha256": "2013c2ede6cedab7e2f6ca7112c86545cf9717d7447b9ee9af9bd1ba8a435d23"
+    },
+    {
+      "path": "movies/american-west/cast.md",
+      "bytes": 37915,
+      "sha256": "24b6a733c90960aef844c1cf7db633531330441291eb8ffd040b1a9dd65466ea"
+    },
+    {
+      "path": "movies/american-west/chapters/chapter-00-pilot.md",
+      "bytes": 32395,
+      "sha256": "f22fbdbbe49742737117b48c447fd6c293736b4f98fc83ad4a6edb453acc4adb"
+    },
+    {
+      "path": "movies/american-west/movie-bible.md",
+      "bytes": 14682,
+      "sha256": "cb10ad84cc88a10c96d1a70f47e9cc863fa604d1b3d89e8b9054d59368333657"
+    },
+    {
+      "path": "movies/american-west/scene-ledgers/aw-01-01-cliff-dawn.json",
+      "bytes": 4566,
+      "sha256": "483c6b8c5a027d006edf5757803da318fd4239c58ff88567a262ad04af2bd896"
+    },
+    {
+      "path": "movies/american-west/story.md",
+      "bytes": 21287,
+      "sha256": "1de52770569683e1dfd5f61ba63d6740c0e0e32989b5fa07c412c78937db9a9d"
+    },
+    {
+      "path": "movies/american-west/style-sheet.md",
+      "bytes": 22598,
+      "sha256": "8bf31748a40a8c5dc592e6b677e4a1557bf3c211460e5d0b15f6c876046bbca9"
+    },
+    {
+      "path": "movies/american-west/world.md",
+      "bytes": 11483,
+      "sha256": "b814535c4df2a0f4cfa172567836d863390c531196e27f2f776ceb80b14aa23b"
+    }
+  ]
+}

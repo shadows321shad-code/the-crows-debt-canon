@@ -1,0 +1,201 @@
+{
+  "scene_id": "aw-01-01-cliff-dawn",
+  "ledger_version": "1.0",
+  "coordinate_system": {
+    "units": "meters",
+    "x_positive": "riders' physical right: the canyon drop side",
+    "y_positive": "the way the riders face: out over the canyon",
+    "z_positive": "up"
+  },
+  "landmarks": {
+    "canyon_drop": {
+      "description": "on the riders' physical right (+X) and ahead (+Y); the ledge edge is just beyond Vane"
+    },
+    "sun": {
+      "description": "low dawn sun ahead-left of the riders (+Y, -X), on the far rim"
+    },
+    "train": {
+      "description": "far below on the canyon floor, ahead-right; seen moving screen-left to screen-right in the rear-right view"
+    },
+    "slope_down": {
+      "description": "behind-left of the riders (-X, -Y): the way they leave in clip 3"
+    }
+  },
+  "entities": {
+    "vane": {
+      "name": "Amos Vane",
+      "mount": "Bishop",
+      "mount_coat": "black",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "heading": [
+        0,
+        1,
+        0
+      ],
+      "identity_lock": "Leads, nearest the edge, black horse Bishop."
+    },
+    "eli": {
+      "name": "Eli Rourke",
+      "mount": "Cinder",
+      "mount_coat": "chestnut",
+      "position": [
+        -1.5,
+        -2,
+        1.6
+      ],
+      "heading": [
+        0,
+        1,
+        0
+      ],
+      "identity_lock": "On Vane's physical left, half a horse length behind, chestnut Cinder."
+    },
+    "gang": {
+      "name": "Gang and masked Crows (group centre)",
+      "position": [
+        -3,
+        -7,
+        1.6
+      ],
+      "heading": [
+        0,
+        1,
+        0
+      ],
+      "identity_lock": "Background group behind and left of Eli."
+    }
+  },
+  "beats": {
+    "hold_formation": {
+      "description": "Clips 1-2 and clip 3 shots 1-3: nobody moves place.",
+      "position_overrides": {},
+      "movement_events": []
+    }
+  },
+  "shots": [
+    {
+      "id": "C01_S1_REAR_RIGHT",
+      "beat": "hold_formation",
+      "description": "Clip 1 shot 1 and its approved start frame: behind the riders, a little to their right and high; horses face screen-right",
+      "camera": {
+        "position": [
+          7,
+          -16,
+          5
+        ],
+        "target": [
+          -0.75,
+          -1,
+          1.6
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "projection": "perspective",
+        "horizontal_fov_degrees": 55,
+        "aspect_ratio": 1.7777778,
+        "roll_degrees": 0
+      },
+      "expected_screen_order": [
+        "eli",
+        "vane"
+      ]
+    },
+    {
+      "id": "C01_S2_RIGHT_FLANK",
+      "beat": "hold_formation",
+      "description": "Clip 1 shot 2: medium side profile, low angle, camera on the riders' right (canyon side)",
+      "camera": {
+        "position": [
+          8,
+          -1.5,
+          1.0
+        ],
+        "target": [
+          -0.75,
+          -1,
+          1.6
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "projection": "perspective",
+        "horizontal_fov_degrees": 55,
+        "aspect_ratio": 1.7777778,
+        "roll_degrees": 0
+      },
+      "expected_screen_order": [
+        "eli",
+        "vane"
+      ]
+    },
+    {
+      "id": "C02_START_FRONT_RIGHT",
+      "beat": "hold_formation",
+      "description": "Clip 2 start frame and two-shots: to the riders' right and a little in front (front-right three-quarter), faces visible, canyon behind the camera",
+      "camera": {
+        "position": [
+          8,
+          3.5,
+          1.9
+        ],
+        "target": [
+          -0.75,
+          -1,
+          1.7
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "projection": "perspective",
+        "horizontal_fov_degrees": 55,
+        "aspect_ratio": 1.7777778,
+        "roll_degrees": 0
+      },
+      "expected_screen_order": [
+        "eli",
+        "vane"
+      ]
+    },
+    {
+      "id": "C02_S2_OVER_VANE_ON_ELI",
+      "beat": "hold_formation",
+      "description": "Clip 2 shot 2: medium close-up on Eli past Vane's shoulder, same right side",
+      "camera": {
+        "position": [
+          2.2,
+          2.6,
+          1.8
+        ],
+        "target": [
+          -1.5,
+          -2,
+          1.7
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "projection": "perspective",
+        "horizontal_fov_degrees": 55,
+        "aspect_ratio": 1.7777778,
+        "roll_degrees": 0
+      },
+      "expected_screen_order": [
+        "eli",
+        "vane"
+      ]
+    }
+  ]
+}
